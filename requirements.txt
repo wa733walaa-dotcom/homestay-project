@@ -1,0 +1,6 @@
+# 数据预处理、导入库、离线评估等脚本依赖（Web 后端已迁移至 backend-spring）
+pandas>=1.5.0
+numpy>=1.23.0
+sqlalchemy>=2.0.0
+pymysql>=1.1.0
+werkzeug>=3.0.0

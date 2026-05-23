@@ -1,0 +1,22 @@
+{
+  "k": 10,
+  "test_ratio": 0.2,
+  "min_user_items": 3,
+  "k_neighbors": 40,
+  "eval_users": 45,
+  "user_cf_users_with_recommendation": 2,
+  "user_cf_coverage": 0.044444,
+  "user_cf": {
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "f1_at_k": 0.0,
+    "hit_rate_at_k": 0.0
+  },
+  "popular_baseline": {
+    "precision_at_k": 0.0,
+    "recall_at_k": 0.0,
+    "f1_at_k": 0.0,
+    "hit_rate_at_k": 0.0
+  },
+  "note": "按用户留出测试交互；P/R/F1 为每用户宏平均。User-CF 仅统计能产生推荐的用户。 若 interactions 来自预处理抽样（如 --max-reviews），用户侧极稀疏会导致可评估用户很少，请对全量 Reviews 重新生成 interactions_clean.csv。"
+}

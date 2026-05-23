@@ -1,0 +1,41 @@
+﻿city,room_type,listing_cnt
+Paris,Entire place,55368
+Sydney,Entire place,20356
+New York,Entire place,19397
+Rio de Janeiro,Entire place,19182
+Rome,Entire place,17246
+New York,Private room,16630
+Cape Town,Entire place,13604
+Sydney,Private room,12437
+Istanbul,Entire place,12393
+Istanbul,Private room,10580
+Mexico City,Entire place,10460
+Bangkok,Entire place,10421
+Rome,Private room,8919
+Mexico City,Private room,8864
+Paris,Private room,7487
+Bangkok,Private room,6888
+Rio de Janeiro,Private room,6605
+Cape Town,Private room,4470
+Hong Kong,Private room,3868
+Hong Kong,Entire place,2574
+Paris,Hotel room,1334
+Rome,Hotel room,1270
+Bangkok,Hotel room,1008
+Istanbul,Hotel room,798
+Bangkok,Shared room,709
+New York,Shared room,686
+Istanbul,Shared room,681
+Rio de Janeiro,Shared room,609
+Sydney,Shared room,593
+Hong Kong,Shared room,427
+Paris,Shared room,424
+Mexico City,Shared room,377
+Cape Town,Hotel room,290
+New York,Hotel room,271
+Mexico City,Hotel room,238
+Sydney,Hotel room,233
+Rome,Shared room,196
+Hong Kong,Hotel room,180
+Cape Town,Shared room,127
+Rio de Janeiro,Hotel room,92
